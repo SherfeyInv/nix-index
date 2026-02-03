@@ -57,7 +57,7 @@ version = "0.14.27"
 
 [dependencies.tokio]
 features = ["full"]
-version = "1.32.0"
+version = "1.38.2"
 
 [dependencies.clap]
 version = "4.3.24"
